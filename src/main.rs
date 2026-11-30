@@ -164,13 +164,13 @@ fn restart_hint() -> String {
     if cfg!(target_os = "macos") && process_running(&["-f", "Antigravity.app/Contents/MacOS/"]) {
         running.push("Antigravity Desktop");
     }
-    if running.is_empty() {
-        "The next agy session will use this account.".into()
-    } else {
-        format!(
-            "{} is running with the old account in memory. Restart it to switch.",
-            running.join(" and ")
-        )
+    match running.as_slice() {
+        [] => "The next agy session will use this account.".into(),
+        [one] => format!("{one} is running with the old account in memory. Restart it to switch."),
+        many => format!(
+            "{} are running with the old account in memory. Restart them to switch.",
+            many.join(" and ")
+        ),
     }
 }
 

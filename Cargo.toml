@@ -1,6 +1,6 @@
 [package]
 name = "antigravity-multi-account"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Multi-account switcher for Google Antigravity CLI (agy): save several Google accounts, switch instantly, and see plan and quota for each."
 license = "MIT"
