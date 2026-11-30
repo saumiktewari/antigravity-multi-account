@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/saumiktewari/antigravity-multi-account/actions/workflows/ci.yml/badge.svg)](https://github.com/saumiktewari/antigravity-multi-account/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/saumiktewari/antigravity-multi-account)](https://github.com/saumiktewari/antigravity-multi-account/releases)
+[![crates.io](https://img.shields.io/crates/v/antigravity-multi-account)](https://crates.io/crates/antigravity-multi-account)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Use multiple Google accounts with Google Antigravity CLI (`agy`).** `agy-accounts` saves each account once, switches between them in one command, and shows the plan and remaining quota for every account, so you never sign out and back in again.
@@ -52,7 +53,7 @@ brew install saumiktewari/tap/agy-accounts
 **With Cargo:**
 
 ```sh
-cargo install --git https://github.com/saumiktewari/antigravity-multi-account
+cargo install antigravity-multi-account
 ```
 
 You need Antigravity CLI (`agy`) installed. Windows is not supported yet.
