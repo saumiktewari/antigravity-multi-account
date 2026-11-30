@@ -1,0 +1,33 @@
+[package]
+name = "antigravity-multi-account"
+version = "0.1.0"
+edition = "2024"
+description = "Multi-account switcher for Google Antigravity CLI (agy): save several Google accounts, switch instantly, and see plan and quota for each."
+license = "MIT"
+authors = ["Saumik Tewari"]
+repository = "https://github.com/saumiktewari/antigravity-multi-account"
+homepage = "https://github.com/saumiktewari/antigravity-multi-account"
+readme = "README.md"
+keywords = ["antigravity", "agy", "multi-account", "account-switcher", "gemini"]
+categories = ["command-line-utilities", "authentication"]
+
+[[bin]]
+name = "agy-accounts"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+opt-level = "z"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+chrono = { version = "0.4.38", default-features = false, features = ["clock", "serde"] }
+clap = { version = "4", features = ["derive"] }
+memchr = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+ureq = { version = "2", features = ["json"] }
