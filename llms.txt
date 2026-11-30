@@ -10,6 +10,7 @@
 ## Install
 
 - Prebuilt binary: `curl -fsSL https://raw.githubusercontent.com/saumiktewari/antigravity-multi-account/main/install.sh | sh`
+- Homebrew: `brew install saumiktewari/tap/agy-accounts`
 - From source: `cargo install --git https://github.com/saumiktewari/antigravity-multi-account`
 
 ## Core commands

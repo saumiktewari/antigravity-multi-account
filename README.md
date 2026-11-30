@@ -43,6 +43,12 @@ Antigravity CLI holds one signed-in Google account at a time. If you have a pers
 curl -fsSL https://raw.githubusercontent.com/saumiktewari/antigravity-multi-account/main/install.sh | sh
 ```
 
+**Homebrew:**
+
+```sh
+brew install saumiktewari/tap/agy-accounts
+```
+
 **With Cargo:**
 
 ```sh
